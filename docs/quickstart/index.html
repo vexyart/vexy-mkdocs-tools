@@ -813,36 +813,34 @@
 </ul>
 <h2 id="create-the-site">Create the site<a class="headerlink" href="#create-the-site" title="Permanent link">&para;</a></h2>
 <ol>
-<li>
-<p>Create the three folders the tool expects:</p>
+<li>Create the three folders the tool expects:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>mkdir<span class="w"> </span>-p<span class="w"> </span>my-site/mkdocs<span class="w"> </span>my-site/src_docs/md<span class="w"> </span>my-site/docs
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">cd</span><span class="w"> </span>my-site
 </code></pre></div>
-</li>
-<li>
-<p>Create <code>mkdocs/mkdocs.yml</code> with this content:</p>
+<ol>
+<li>Create <code>mkdocs/mkdocs.yml</code> with this content:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nt">site_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">My site</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="nt">docs_dir</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">../src_docs/md</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="nt">theme</span><span class="p">:</span>
 <a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx</span>
 </code></pre></div>
 <p><code>docs_dir</code> is resolved against the folder that holds <code>mkdocs.yml</code>, so
-<code>../src_docs/md</code> points from <code>mkdocs/</code> to the Markdown folder. The theme
-name is <code>materialx</code>, not <code>material</code>.</p>
-</li>
-<li>
-<p>Create the first page, <code>src_docs/md/index.md</code>:</p>
+   <code>../src_docs/md</code> points from <code>mkdocs/</code> to the Markdown folder. The theme
+   name is <code>materialx</code>, not <code>material</code>.</p>
+<ol>
+<li>Create the first page, <code>src_docs/md/index.md</code>:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="gh"># Hello</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>This is my site.
 </code></pre></div>
-</li>
-<li>
-<p>Build the site:</p>
+<ol>
+<li>Build the site:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>uvx<span class="w"> </span>vexy-mkdocs-tools<span class="w"> </span>build
 </code></pre></div>
-</li>
-</ol>
 <p>The tool prints its steps:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>WARNING  | flowmark not on PATH; install the [flowmark] extra (`uv pip install vexy-mkdocs-tools[flowmark]`) to enable this step
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>INFO     | Cleaned /…/my-site/docs (preserved CNAME)
@@ -861,14 +859,12 @@ add <code>--no-format</code>.</p>
 <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop it; the tool then prints <code>Server stopped</code>.</p>
 <h2 id="add-a-custom-domain">Add a custom domain<a class="headerlink" href="#add-a-custom-domain" title="Permanent link">&para;</a></h2>
 <ol>
-<li>
-<p>Put the domain in <code>src_docs/md/CNAME</code>:</p>
+<li>Put the domain in <code>src_docs/md/CNAME</code>:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="nb">echo</span><span class="w"> </span>docs.example.com<span class="w"> </span>&gt;<span class="w"> </span>src_docs/md/CNAME
 </code></pre></div>
-</li>
-<li>
-<p>Build again.</p>
-</li>
+<ol>
+<li>Build again.</li>
 </ol>
 <p>ProperDocs copies every file that is not Markdown from <code>src_docs/md/</code> to
 <code>docs/</code>, so <code>docs/CNAME</code> is written on every build. A <code>CNAME</code> that exists only in

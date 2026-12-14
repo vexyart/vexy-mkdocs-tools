@@ -1097,10 +1097,10 @@ folder with <code>--root</code>:</p>
 <p>The command prints the installed version, for example <code>0.1.1</code>.</p>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
+</div>
 <p>Outside a site folder and without <code>--root</code>, every command stops with a
 <code>BuildError: cannot locate site root …</code> traceback. See
-<a href="#troubleshooting-cannot-locate-site-root">Troubleshooting</a>.</p>
-</div></section><section class="print-page" id="quickstart" heading-number="3"><nav class='md-tags'><span class='md-tag'>Developer guide</span></nav><h1 id="quick-start">Quick start<a class="headerlink" href="#quickstart-quick-start" title="Permanent link">&para;</a></h1>
+<a href="#troubleshooting-cannot-locate-site-root">Troubleshooting</a>.</p></section><section class="print-page" id="quickstart" heading-number="3"><nav class='md-tags'><span class='md-tag'>Developer guide</span></nav><h1 id="quick-start">Quick start<a class="headerlink" href="#quickstart-quick-start" title="Permanent link">&para;</a></h1>
 <p>This page creates a new documentation site and builds it with <code>vmt</code>.</p>
 <h2 id="quickstart-prerequisites">Prerequisites<a class="headerlink" href="#quickstart-prerequisites" title="Permanent link">&para;</a></h2>
 <ul>
@@ -1109,36 +1109,34 @@ folder with <code>--root</code>:</p>
 </ul>
 <h2 id="quickstart-create-the-site">Create the site<a class="headerlink" href="#quickstart-create-the-site" title="Permanent link">&para;</a></h2>
 <ol>
-<li>
-<p>Create the three folders the tool expects:</p>
+<li>Create the three folders the tool expects:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#quickstart-__codelineno-0-1"></a>mkdir<span class="w"> </span>-p<span class="w"> </span>my-site/mkdocs<span class="w"> </span>my-site/src_docs/md<span class="w"> </span>my-site/docs
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#quickstart-__codelineno-0-2"></a><span class="nb">cd</span><span class="w"> </span>my-site
 </code></pre></div>
-</li>
-<li>
-<p>Create <code>mkdocs/mkdocs.yml</code> with this content:</p>
+<ol>
+<li>Create <code>mkdocs/mkdocs.yml</code> with this content:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#quickstart-__codelineno-1-1"></a><span class="nt">site_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">My site</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#quickstart-__codelineno-1-2"></a><span class="nt">docs_dir</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">../src_docs/md</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#quickstart-__codelineno-1-3"></a><span class="nt">theme</span><span class="p">:</span>
 <a id="__codelineno-1-4" name="__codelineno-1-4" href="#quickstart-__codelineno-1-4"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx</span>
 </code></pre></div>
 <p><code>docs_dir</code> is resolved against the folder that holds <code>mkdocs.yml</code>, so
-<code>../src_docs/md</code> points from <code>mkdocs/</code> to the Markdown folder. The theme
-name is <code>materialx</code>, not <code>material</code>.</p>
-</li>
-<li>
-<p>Create the first page, <code>src_docs/md/index.md</code>:</p>
+   <code>../src_docs/md</code> points from <code>mkdocs/</code> to the Markdown folder. The theme
+   name is <code>materialx</code>, not <code>material</code>.</p>
+<ol>
+<li>Create the first page, <code>src_docs/md/index.md</code>:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#quickstart-__codelineno-2-1"></a><span class="gh"># Hello</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#quickstart-__codelineno-2-2"></a>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#quickstart-__codelineno-2-3"></a>This is my site.
 </code></pre></div>
-</li>
-<li>
-<p>Build the site:</p>
+<ol>
+<li>Build the site:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#quickstart-__codelineno-3-1"></a>uvx<span class="w"> </span>vexy-mkdocs-tools<span class="w"> </span>build
 </code></pre></div>
-</li>
-</ol>
 <p>The tool prints its steps:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#quickstart-__codelineno-4-1"></a>WARNING  | flowmark not on PATH; install the [flowmark] extra (`uv pip install vexy-mkdocs-tools[flowmark]`) to enable this step
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#quickstart-__codelineno-4-2"></a>INFO     | Cleaned /…/my-site/docs (preserved CNAME)
@@ -1157,14 +1155,12 @@ add <code>--no-format</code>.</p>
 <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop it; the tool then prints <code>Server stopped</code>.</p>
 <h2 id="quickstart-add-a-custom-domain">Add a custom domain<a class="headerlink" href="#quickstart-add-a-custom-domain" title="Permanent link">&para;</a></h2>
 <ol>
-<li>
-<p>Put the domain in <code>src_docs/md/CNAME</code>:</p>
+<li>Put the domain in <code>src_docs/md/CNAME</code>:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#quickstart-__codelineno-6-1"></a><span class="nb">echo</span><span class="w"> </span>docs.example.com<span class="w"> </span>&gt;<span class="w"> </span>src_docs/md/CNAME
 </code></pre></div>
-</li>
-<li>
-<p>Build again.</p>
-</li>
+<ol>
+<li>Build again.</li>
 </ol>
 <p>ProperDocs copies every file that is not Markdown from <code>src_docs/md/</code> to
 <code>docs/</code>, so <code>docs/CNAME</code> is written on every build. A <code>CNAME</code> that exists only in
@@ -1518,83 +1514,151 @@ for one prints a hint such as <code>pip install properdocs-theme-mkdocs</code>.<
 </code></pre></div>
 <div class="admonition note">
 <p class="admonition-title">Note</p>
+</div>
 <p>Some plugins need options before they run. For example, <code>llmstxt</code> without a
 <code>sections</code> option stops the build with
 <code>Plugin 'llmstxt' option 'sections': Required configuration not provided.</code>
 Check each plugin's documentation; <code>vmt</code> passes the file to ProperDocs
 unchanged.</p>
-</div>
 <h2 id="configuration-the-configuration-used-by-this-site">The configuration used by this site<a class="headerlink" href="#configuration-the-configuration-used-by-this-site" title="Permanent link">&para;</a></h2>
 <p>This code block is read from the actual site configuration at build time:</p>
 <div class="highlight"><span class="filename">Site configuration</span><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#configuration-__codelineno-5-1"></a><span class="c1"># this_file: src_docs/mkdocs.yml</span>
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#configuration-__codelineno-5-2"></a><span class="nt">site_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vexy-mkdocs-tools</span>
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#configuration-__codelineno-5-3"></a><span class="nt">site_description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">One command that builds every FontLab/Vexy documentation site with ProperDocs, MaterialX and a bundled plugin set</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#configuration-__codelineno-5-4"></a><span class="nt">site_url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://vexy.dev/vexy-mkdocs-tools/</span>
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#configuration-__codelineno-5-5"></a><span class="nt">repo_url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://github.com/vexyart/vexy-mkdocs-tools</span>
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#configuration-__codelineno-5-6"></a><span class="nt">repo_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vexyart/vexy-mkdocs-tools</span>
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#configuration-__codelineno-5-7"></a><span class="nt">edit_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">edit/main/src_docs/md/</span>
-<a id="__codelineno-5-8" name="__codelineno-5-8" href="#configuration-__codelineno-5-8"></a><span class="nt">docs_dir</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">md</span>
-<a id="__codelineno-5-9" name="__codelineno-5-9" href="#configuration-__codelineno-5-9"></a><span class="nt">site_dir</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">../docs</span>
-<a id="__codelineno-5-10" name="__codelineno-5-10" href="#configuration-__codelineno-5-10"></a><span class="nt">use_directory_urls</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-<a id="__codelineno-5-11" name="__codelineno-5-11" href="#configuration-__codelineno-5-11"></a><span class="nt">theme</span><span class="p">:</span>
-<a id="__codelineno-5-12" name="__codelineno-5-12" href="#configuration-__codelineno-5-12"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx</span>
-<a id="__codelineno-5-13" name="__codelineno-5-13" href="#configuration-__codelineno-5-13"></a><span class="w">  </span><span class="nt">features</span><span class="p">:</span>
-<a id="__codelineno-5-14" name="__codelineno-5-14" href="#configuration-__codelineno-5-14"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navigation.path</span>
-<a id="__codelineno-5-15" name="__codelineno-5-15" href="#configuration-__codelineno-5-15"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navigation.sections</span>
-<a id="__codelineno-5-16" name="__codelineno-5-16" href="#configuration-__codelineno-5-16"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navigation.top</span>
-<a id="__codelineno-5-17" name="__codelineno-5-17" href="#configuration-__codelineno-5-17"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navigation.footer</span>
-<a id="__codelineno-5-18" name="__codelineno-5-18" href="#configuration-__codelineno-5-18"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">toc.follow</span>
-<a id="__codelineno-5-19" name="__codelineno-5-19" href="#configuration-__codelineno-5-19"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">search.highlight</span>
-<a id="__codelineno-5-20" name="__codelineno-5-20" href="#configuration-__codelineno-5-20"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">content.code.copy</span>
-<a id="__codelineno-5-21" name="__codelineno-5-21" href="#configuration-__codelineno-5-21"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">content.code.annotate</span>
-<a id="__codelineno-5-22" name="__codelineno-5-22" href="#configuration-__codelineno-5-22"></a><span class="w">  </span><span class="nt">palette</span><span class="p">:</span>
-<a id="__codelineno-5-23" name="__codelineno-5-23" href="#configuration-__codelineno-5-23"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">scheme</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">default</span>
-<a id="__codelineno-5-24" name="__codelineno-5-24" href="#configuration-__codelineno-5-24"></a><span class="w">      </span><span class="nt">primary</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">indigo</span>
-<a id="__codelineno-5-25" name="__codelineno-5-25" href="#configuration-__codelineno-5-25"></a><span class="w">      </span><span class="nt">accent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">indigo</span>
-<a id="__codelineno-5-26" name="__codelineno-5-26" href="#configuration-__codelineno-5-26"></a><span class="w">      </span><span class="nt">toggle</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">icon</span><span class="p">:</span><span class="w"> </span><span class="nv">material/brightness-7</span><span class="p p-Indicator">,</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">Switch to dark mode</span><span class="p p-Indicator">}</span>
-<a id="__codelineno-5-27" name="__codelineno-5-27" href="#configuration-__codelineno-5-27"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">scheme</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">slate</span>
-<a id="__codelineno-5-28" name="__codelineno-5-28" href="#configuration-__codelineno-5-28"></a><span class="w">      </span><span class="nt">primary</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">indigo</span>
-<a id="__codelineno-5-29" name="__codelineno-5-29" href="#configuration-__codelineno-5-29"></a><span class="w">      </span><span class="nt">accent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">indigo</span>
-<a id="__codelineno-5-30" name="__codelineno-5-30" href="#configuration-__codelineno-5-30"></a><span class="w">      </span><span class="nt">toggle</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">icon</span><span class="p">:</span><span class="w"> </span><span class="nv">material/brightness-4</span><span class="p p-Indicator">,</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">Switch to light mode</span><span class="p p-Indicator">}</span>
-<a id="__codelineno-5-31" name="__codelineno-5-31" href="#configuration-__codelineno-5-31"></a><span class="nt">markdown_extensions</span><span class="p">:</span>
-<a id="__codelineno-5-32" name="__codelineno-5-32" href="#configuration-__codelineno-5-32"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">abbr</span>
-<a id="__codelineno-5-33" name="__codelineno-5-33" href="#configuration-__codelineno-5-33"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">admonition</span>
-<a id="__codelineno-5-34" name="__codelineno-5-34" href="#configuration-__codelineno-5-34"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">attr_list</span>
-<a id="__codelineno-5-35" name="__codelineno-5-35" href="#configuration-__codelineno-5-35"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">def_list</span>
-<a id="__codelineno-5-36" name="__codelineno-5-36" href="#configuration-__codelineno-5-36"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">footnotes</span>
-<a id="__codelineno-5-37" name="__codelineno-5-37" href="#configuration-__codelineno-5-37"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">md_in_html</span>
-<a id="__codelineno-5-38" name="__codelineno-5-38" href="#configuration-__codelineno-5-38"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tables</span>
-<a id="__codelineno-5-39" name="__codelineno-5-39" href="#configuration-__codelineno-5-39"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">toc</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">permalink</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">}</span>
-<a id="__codelineno-5-40" name="__codelineno-5-40" href="#configuration-__codelineno-5-40"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.details</span>
-<a id="__codelineno-5-41" name="__codelineno-5-41" href="#configuration-__codelineno-5-41"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">pymdownx.highlight</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">anchor_linenums</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">}</span>
-<a id="__codelineno-5-42" name="__codelineno-5-42" href="#configuration-__codelineno-5-42"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.inlinehilite</span>
-<a id="__codelineno-5-43" name="__codelineno-5-43" href="#configuration-__codelineno-5-43"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.keys</span>
-<a id="__codelineno-5-44" name="__codelineno-5-44" href="#configuration-__codelineno-5-44"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.mark</span>
-<a id="__codelineno-5-45" name="__codelineno-5-45" href="#configuration-__codelineno-5-45"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.superfences</span>
-<a id="__codelineno-5-46" name="__codelineno-5-46" href="#configuration-__codelineno-5-46"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">pymdownx.tabbed</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">alternate_style</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">}</span>
-<a id="__codelineno-5-47" name="__codelineno-5-47" href="#configuration-__codelineno-5-47"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">pymdownx.tasklist</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">custom_checkbox</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">}</span>
-<a id="__codelineno-5-48" name="__codelineno-5-48" href="#configuration-__codelineno-5-48"></a><span class="nt">plugins</span><span class="p">:</span>
-<a id="__codelineno-5-49" name="__codelineno-5-49" href="#configuration-__codelineno-5-49"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx/meta</span>
-<a id="__codelineno-5-50" name="__codelineno-5-50" href="#configuration-__codelineno-5-50"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx/tags</span>
-<a id="__codelineno-5-51" name="__codelineno-5-51" href="#configuration-__codelineno-5-51"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">awesome-nav</span>
-<a id="__codelineno-5-52" name="__codelineno-5-52" href="#configuration-__codelineno-5-52"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">autorefs</span>
-<a id="__codelineno-5-53" name="__codelineno-5-53" href="#configuration-__codelineno-5-53"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">mkdocstrings</span><span class="p">:</span>
-<a id="__codelineno-5-54" name="__codelineno-5-54" href="#configuration-__codelineno-5-54"></a><span class="w">      </span><span class="nt">handlers</span><span class="p">:</span>
-<a id="__codelineno-5-55" name="__codelineno-5-55" href="#configuration-__codelineno-5-55"></a><span class="w">        </span><span class="nt">python</span><span class="p">:</span>
-<a id="__codelineno-5-56" name="__codelineno-5-56" href="#configuration-__codelineno-5-56"></a><span class="w">          </span><span class="nt">paths</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">../src</span><span class="p p-Indicator">]</span>
-<a id="__codelineno-5-57" name="__codelineno-5-57" href="#configuration-__codelineno-5-57"></a><span class="w">          </span><span class="nt">options</span><span class="p">:</span>
-<a id="__codelineno-5-58" name="__codelineno-5-58" href="#configuration-__codelineno-5-58"></a><span class="w">            </span><span class="nt">allow_inspection</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
-<a id="__codelineno-5-59" name="__codelineno-5-59" href="#configuration-__codelineno-5-59"></a><span class="w">            </span><span class="nt">docstring_style</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">null</span>
-<a id="__codelineno-5-60" name="__codelineno-5-60" href="#configuration-__codelineno-5-60"></a><span class="w">            </span><span class="nt">show_root_heading</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-<a id="__codelineno-5-61" name="__codelineno-5-61" href="#configuration-__codelineno-5-61"></a><span class="w">            </span><span class="nt">show_source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-<a id="__codelineno-5-62" name="__codelineno-5-62" href="#configuration-__codelineno-5-62"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">include-markdown</span>
-<a id="__codelineno-5-63" name="__codelineno-5-63" href="#configuration-__codelineno-5-63"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">codeinclude</span><span class="p">:</span>
-<a id="__codelineno-5-64" name="__codelineno-5-64" href="#configuration-__codelineno-5-64"></a><span class="w">      </span><span class="nt">title_mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mkdocs-material</span>
-<a id="__codelineno-5-65" name="__codelineno-5-65" href="#configuration-__codelineno-5-65"></a><span class="w">      </span><span class="nt">block_throw</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-<a id="__codelineno-5-66" name="__codelineno-5-66" href="#configuration-__codelineno-5-66"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx/search</span>
-<a id="__codelineno-5-67" name="__codelineno-5-67" href="#configuration-__codelineno-5-67"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">print-site</span><span class="p">:</span>
-<a id="__codelineno-5-68" name="__codelineno-5-68" href="#configuration-__codelineno-5-68"></a><span class="w">      </span><span class="nt">add_to_navigation</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-<a id="__codelineno-5-69" name="__codelineno-5-69" href="#configuration-__codelineno-5-69"></a><span class="w">      </span><span class="nt">print_page_title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Print this guide</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#configuration-__codelineno-5-2"></a>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#configuration-__codelineno-5-3"></a><span class="nt">site_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vexy-mkdocs-tools</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#configuration-__codelineno-5-4"></a>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#configuration-__codelineno-5-5"></a><span class="nt">site_description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">One command that builds every FontLab/Vexy documentation site with ProperDocs, MaterialX and a bundled plugin set</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#configuration-__codelineno-5-6"></a>
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#configuration-__codelineno-5-7"></a><span class="nt">site_url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://vexy.dev/vexy-mkdocs-tools/</span>
+<a id="__codelineno-5-8" name="__codelineno-5-8" href="#configuration-__codelineno-5-8"></a>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#configuration-__codelineno-5-9"></a><span class="nt">repo_url</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://github.com/vexyart/vexy-mkdocs-tools</span>
+<a id="__codelineno-5-10" name="__codelineno-5-10" href="#configuration-__codelineno-5-10"></a>
+<a id="__codelineno-5-11" name="__codelineno-5-11" href="#configuration-__codelineno-5-11"></a><span class="nt">repo_name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vexyart/vexy-mkdocs-tools</span>
+<a id="__codelineno-5-12" name="__codelineno-5-12" href="#configuration-__codelineno-5-12"></a>
+<a id="__codelineno-5-13" name="__codelineno-5-13" href="#configuration-__codelineno-5-13"></a><span class="nt">edit_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">edit/main/src_docs/md/</span>
+<a id="__codelineno-5-14" name="__codelineno-5-14" href="#configuration-__codelineno-5-14"></a>
+<a id="__codelineno-5-15" name="__codelineno-5-15" href="#configuration-__codelineno-5-15"></a><span class="nt">docs_dir</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">md</span>
+<a id="__codelineno-5-16" name="__codelineno-5-16" href="#configuration-__codelineno-5-16"></a>
+<a id="__codelineno-5-17" name="__codelineno-5-17" href="#configuration-__codelineno-5-17"></a><span class="nt">site_dir</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">../docs</span>
+<a id="__codelineno-5-18" name="__codelineno-5-18" href="#configuration-__codelineno-5-18"></a>
+<a id="__codelineno-5-19" name="__codelineno-5-19" href="#configuration-__codelineno-5-19"></a><span class="nt">use_directory_urls</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<a id="__codelineno-5-20" name="__codelineno-5-20" href="#configuration-__codelineno-5-20"></a>
+<a id="__codelineno-5-21" name="__codelineno-5-21" href="#configuration-__codelineno-5-21"></a><span class="nt">theme</span><span class="p">:</span>
+<a id="__codelineno-5-22" name="__codelineno-5-22" href="#configuration-__codelineno-5-22"></a>
+<a id="__codelineno-5-23" name="__codelineno-5-23" href="#configuration-__codelineno-5-23"></a><span class="w">  </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx</span>
+<a id="__codelineno-5-24" name="__codelineno-5-24" href="#configuration-__codelineno-5-24"></a>
+<a id="__codelineno-5-25" name="__codelineno-5-25" href="#configuration-__codelineno-5-25"></a><span class="w">  </span><span class="nt">features</span><span class="p">:</span>
+<a id="__codelineno-5-26" name="__codelineno-5-26" href="#configuration-__codelineno-5-26"></a>
+<a id="__codelineno-5-27" name="__codelineno-5-27" href="#configuration-__codelineno-5-27"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navigation.path</span>
+<a id="__codelineno-5-28" name="__codelineno-5-28" href="#configuration-__codelineno-5-28"></a>
+<a id="__codelineno-5-29" name="__codelineno-5-29" href="#configuration-__codelineno-5-29"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navigation.sections</span>
+<a id="__codelineno-5-30" name="__codelineno-5-30" href="#configuration-__codelineno-5-30"></a>
+<a id="__codelineno-5-31" name="__codelineno-5-31" href="#configuration-__codelineno-5-31"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navigation.top</span>
+<a id="__codelineno-5-32" name="__codelineno-5-32" href="#configuration-__codelineno-5-32"></a>
+<a id="__codelineno-5-33" name="__codelineno-5-33" href="#configuration-__codelineno-5-33"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navigation.footer</span>
+<a id="__codelineno-5-34" name="__codelineno-5-34" href="#configuration-__codelineno-5-34"></a>
+<a id="__codelineno-5-35" name="__codelineno-5-35" href="#configuration-__codelineno-5-35"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">toc.follow</span>
+<a id="__codelineno-5-36" name="__codelineno-5-36" href="#configuration-__codelineno-5-36"></a>
+<a id="__codelineno-5-37" name="__codelineno-5-37" href="#configuration-__codelineno-5-37"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">search.highlight</span>
+<a id="__codelineno-5-38" name="__codelineno-5-38" href="#configuration-__codelineno-5-38"></a>
+<a id="__codelineno-5-39" name="__codelineno-5-39" href="#configuration-__codelineno-5-39"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">content.code.copy</span>
+<a id="__codelineno-5-40" name="__codelineno-5-40" href="#configuration-__codelineno-5-40"></a>
+<a id="__codelineno-5-41" name="__codelineno-5-41" href="#configuration-__codelineno-5-41"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">content.code.annotate</span>
+<a id="__codelineno-5-42" name="__codelineno-5-42" href="#configuration-__codelineno-5-42"></a>
+<a id="__codelineno-5-43" name="__codelineno-5-43" href="#configuration-__codelineno-5-43"></a><span class="w">  </span><span class="nt">palette</span><span class="p">:</span>
+<a id="__codelineno-5-44" name="__codelineno-5-44" href="#configuration-__codelineno-5-44"></a>
+<a id="__codelineno-5-45" name="__codelineno-5-45" href="#configuration-__codelineno-5-45"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">scheme</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">default</span>
+<a id="__codelineno-5-46" name="__codelineno-5-46" href="#configuration-__codelineno-5-46"></a>
+<a id="__codelineno-5-47" name="__codelineno-5-47" href="#configuration-__codelineno-5-47"></a><span class="w">      </span><span class="nt">primary</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">indigo</span>
+<a id="__codelineno-5-48" name="__codelineno-5-48" href="#configuration-__codelineno-5-48"></a>
+<a id="__codelineno-5-49" name="__codelineno-5-49" href="#configuration-__codelineno-5-49"></a><span class="w">      </span><span class="nt">accent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">indigo</span>
+<a id="__codelineno-5-50" name="__codelineno-5-50" href="#configuration-__codelineno-5-50"></a>
+<a id="__codelineno-5-51" name="__codelineno-5-51" href="#configuration-__codelineno-5-51"></a><span class="w">      </span><span class="nt">toggle</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">icon</span><span class="p">:</span><span class="w"> </span><span class="nv">material/brightness-7</span><span class="p p-Indicator">,</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">Switch to dark mode</span><span class="p p-Indicator">}</span>
+<a id="__codelineno-5-52" name="__codelineno-5-52" href="#configuration-__codelineno-5-52"></a>
+<a id="__codelineno-5-53" name="__codelineno-5-53" href="#configuration-__codelineno-5-53"></a><span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">scheme</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">slate</span>
+<a id="__codelineno-5-54" name="__codelineno-5-54" href="#configuration-__codelineno-5-54"></a>
+<a id="__codelineno-5-55" name="__codelineno-5-55" href="#configuration-__codelineno-5-55"></a><span class="w">      </span><span class="nt">primary</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">indigo</span>
+<a id="__codelineno-5-56" name="__codelineno-5-56" href="#configuration-__codelineno-5-56"></a>
+<a id="__codelineno-5-57" name="__codelineno-5-57" href="#configuration-__codelineno-5-57"></a><span class="w">      </span><span class="nt">accent</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">indigo</span>
+<a id="__codelineno-5-58" name="__codelineno-5-58" href="#configuration-__codelineno-5-58"></a>
+<a id="__codelineno-5-59" name="__codelineno-5-59" href="#configuration-__codelineno-5-59"></a><span class="w">      </span><span class="nt">toggle</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">icon</span><span class="p">:</span><span class="w"> </span><span class="nv">material/brightness-4</span><span class="p p-Indicator">,</span><span class="nt"> name</span><span class="p">:</span><span class="w"> </span><span class="nv">Switch to light mode</span><span class="p p-Indicator">}</span>
+<a id="__codelineno-5-60" name="__codelineno-5-60" href="#configuration-__codelineno-5-60"></a>
+<a id="__codelineno-5-61" name="__codelineno-5-61" href="#configuration-__codelineno-5-61"></a><span class="nt">markdown_extensions</span><span class="p">:</span>
+<a id="__codelineno-5-62" name="__codelineno-5-62" href="#configuration-__codelineno-5-62"></a>
+<a id="__codelineno-5-63" name="__codelineno-5-63" href="#configuration-__codelineno-5-63"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">abbr</span>
+<a id="__codelineno-5-64" name="__codelineno-5-64" href="#configuration-__codelineno-5-64"></a>
+<a id="__codelineno-5-65" name="__codelineno-5-65" href="#configuration-__codelineno-5-65"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">admonition</span>
+<a id="__codelineno-5-66" name="__codelineno-5-66" href="#configuration-__codelineno-5-66"></a>
+<a id="__codelineno-5-67" name="__codelineno-5-67" href="#configuration-__codelineno-5-67"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">attr_list</span>
+<a id="__codelineno-5-68" name="__codelineno-5-68" href="#configuration-__codelineno-5-68"></a>
+<a id="__codelineno-5-69" name="__codelineno-5-69" href="#configuration-__codelineno-5-69"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">def_list</span>
+<a id="__codelineno-5-70" name="__codelineno-5-70" href="#configuration-__codelineno-5-70"></a>
+<a id="__codelineno-5-71" name="__codelineno-5-71" href="#configuration-__codelineno-5-71"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">footnotes</span>
+<a id="__codelineno-5-72" name="__codelineno-5-72" href="#configuration-__codelineno-5-72"></a>
+<a id="__codelineno-5-73" name="__codelineno-5-73" href="#configuration-__codelineno-5-73"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">md_in_html</span>
+<a id="__codelineno-5-74" name="__codelineno-5-74" href="#configuration-__codelineno-5-74"></a>
+<a id="__codelineno-5-75" name="__codelineno-5-75" href="#configuration-__codelineno-5-75"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tables</span>
+<a id="__codelineno-5-76" name="__codelineno-5-76" href="#configuration-__codelineno-5-76"></a>
+<a id="__codelineno-5-77" name="__codelineno-5-77" href="#configuration-__codelineno-5-77"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">toc</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">permalink</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">}</span>
+<a id="__codelineno-5-78" name="__codelineno-5-78" href="#configuration-__codelineno-5-78"></a>
+<a id="__codelineno-5-79" name="__codelineno-5-79" href="#configuration-__codelineno-5-79"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.details</span>
+<a id="__codelineno-5-80" name="__codelineno-5-80" href="#configuration-__codelineno-5-80"></a>
+<a id="__codelineno-5-81" name="__codelineno-5-81" href="#configuration-__codelineno-5-81"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">pymdownx.highlight</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">anchor_linenums</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">}</span>
+<a id="__codelineno-5-82" name="__codelineno-5-82" href="#configuration-__codelineno-5-82"></a>
+<a id="__codelineno-5-83" name="__codelineno-5-83" href="#configuration-__codelineno-5-83"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.inlinehilite</span>
+<a id="__codelineno-5-84" name="__codelineno-5-84" href="#configuration-__codelineno-5-84"></a>
+<a id="__codelineno-5-85" name="__codelineno-5-85" href="#configuration-__codelineno-5-85"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.keys</span>
+<a id="__codelineno-5-86" name="__codelineno-5-86" href="#configuration-__codelineno-5-86"></a>
+<a id="__codelineno-5-87" name="__codelineno-5-87" href="#configuration-__codelineno-5-87"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.mark</span>
+<a id="__codelineno-5-88" name="__codelineno-5-88" href="#configuration-__codelineno-5-88"></a>
+<a id="__codelineno-5-89" name="__codelineno-5-89" href="#configuration-__codelineno-5-89"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pymdownx.superfences</span>
+<a id="__codelineno-5-90" name="__codelineno-5-90" href="#configuration-__codelineno-5-90"></a>
+<a id="__codelineno-5-91" name="__codelineno-5-91" href="#configuration-__codelineno-5-91"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">pymdownx.tabbed</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">alternate_style</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">}</span>
+<a id="__codelineno-5-92" name="__codelineno-5-92" href="#configuration-__codelineno-5-92"></a>
+<a id="__codelineno-5-93" name="__codelineno-5-93" href="#configuration-__codelineno-5-93"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">pymdownx.tasklist</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">custom_checkbox</span><span class="p">:</span><span class="w"> </span><span class="nv">true</span><span class="p p-Indicator">}</span>
+<a id="__codelineno-5-94" name="__codelineno-5-94" href="#configuration-__codelineno-5-94"></a>
+<a id="__codelineno-5-95" name="__codelineno-5-95" href="#configuration-__codelineno-5-95"></a><span class="nt">plugins</span><span class="p">:</span>
+<a id="__codelineno-5-96" name="__codelineno-5-96" href="#configuration-__codelineno-5-96"></a>
+<a id="__codelineno-5-97" name="__codelineno-5-97" href="#configuration-__codelineno-5-97"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx/meta</span>
+<a id="__codelineno-5-98" name="__codelineno-5-98" href="#configuration-__codelineno-5-98"></a>
+<a id="__codelineno-5-99" name="__codelineno-5-99" href="#configuration-__codelineno-5-99"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx/tags</span>
+<a id="__codelineno-5-100" name="__codelineno-5-100" href="#configuration-__codelineno-5-100"></a>
+<a id="__codelineno-5-101" name="__codelineno-5-101" href="#configuration-__codelineno-5-101"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">awesome-nav</span>
+<a id="__codelineno-5-102" name="__codelineno-5-102" href="#configuration-__codelineno-5-102"></a>
+<a id="__codelineno-5-103" name="__codelineno-5-103" href="#configuration-__codelineno-5-103"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">autorefs</span>
+<a id="__codelineno-5-104" name="__codelineno-5-104" href="#configuration-__codelineno-5-104"></a>
+<a id="__codelineno-5-105" name="__codelineno-5-105" href="#configuration-__codelineno-5-105"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">mkdocstrings</span><span class="p">:</span>
+<a id="__codelineno-5-106" name="__codelineno-5-106" href="#configuration-__codelineno-5-106"></a>
+<a id="__codelineno-5-107" name="__codelineno-5-107" href="#configuration-__codelineno-5-107"></a><span class="w">      </span><span class="nt">handlers</span><span class="p">:</span>
+<a id="__codelineno-5-108" name="__codelineno-5-108" href="#configuration-__codelineno-5-108"></a>
+<a id="__codelineno-5-109" name="__codelineno-5-109" href="#configuration-__codelineno-5-109"></a><span class="w">        </span><span class="nt">python</span><span class="p">:</span>
+<a id="__codelineno-5-110" name="__codelineno-5-110" href="#configuration-__codelineno-5-110"></a>
+<a id="__codelineno-5-111" name="__codelineno-5-111" href="#configuration-__codelineno-5-111"></a><span class="w">          </span><span class="nt">paths</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">../src</span><span class="p p-Indicator">]</span>
+<a id="__codelineno-5-112" name="__codelineno-5-112" href="#configuration-__codelineno-5-112"></a>
+<a id="__codelineno-5-113" name="__codelineno-5-113" href="#configuration-__codelineno-5-113"></a><span class="w">          </span><span class="nt">options</span><span class="p">:</span>
+<a id="__codelineno-5-114" name="__codelineno-5-114" href="#configuration-__codelineno-5-114"></a>
+<a id="__codelineno-5-115" name="__codelineno-5-115" href="#configuration-__codelineno-5-115"></a><span class="w">            </span><span class="nt">allow_inspection</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">false</span>
+<a id="__codelineno-5-116" name="__codelineno-5-116" href="#configuration-__codelineno-5-116"></a>
+<a id="__codelineno-5-117" name="__codelineno-5-117" href="#configuration-__codelineno-5-117"></a><span class="w">            </span><span class="nt">docstring_style</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">null</span>
+<a id="__codelineno-5-118" name="__codelineno-5-118" href="#configuration-__codelineno-5-118"></a>
+<a id="__codelineno-5-119" name="__codelineno-5-119" href="#configuration-__codelineno-5-119"></a><span class="w">            </span><span class="nt">show_root_heading</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<a id="__codelineno-5-120" name="__codelineno-5-120" href="#configuration-__codelineno-5-120"></a>
+<a id="__codelineno-5-121" name="__codelineno-5-121" href="#configuration-__codelineno-5-121"></a><span class="w">            </span><span class="nt">show_source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<a id="__codelineno-5-122" name="__codelineno-5-122" href="#configuration-__codelineno-5-122"></a>
+<a id="__codelineno-5-123" name="__codelineno-5-123" href="#configuration-__codelineno-5-123"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">include-markdown</span>
+<a id="__codelineno-5-124" name="__codelineno-5-124" href="#configuration-__codelineno-5-124"></a>
+<a id="__codelineno-5-125" name="__codelineno-5-125" href="#configuration-__codelineno-5-125"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">codeinclude</span><span class="p">:</span>
+<a id="__codelineno-5-126" name="__codelineno-5-126" href="#configuration-__codelineno-5-126"></a>
+<a id="__codelineno-5-127" name="__codelineno-5-127" href="#configuration-__codelineno-5-127"></a><span class="w">      </span><span class="nt">title_mode</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">mkdocs-material</span>
+<a id="__codelineno-5-128" name="__codelineno-5-128" href="#configuration-__codelineno-5-128"></a>
+<a id="__codelineno-5-129" name="__codelineno-5-129" href="#configuration-__codelineno-5-129"></a><span class="w">      </span><span class="nt">block_throw</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<a id="__codelineno-5-130" name="__codelineno-5-130" href="#configuration-__codelineno-5-130"></a>
+<a id="__codelineno-5-131" name="__codelineno-5-131" href="#configuration-__codelineno-5-131"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">materialx/search</span>
+<a id="__codelineno-5-132" name="__codelineno-5-132" href="#configuration-__codelineno-5-132"></a>
+<a id="__codelineno-5-133" name="__codelineno-5-133" href="#configuration-__codelineno-5-133"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">print-site</span><span class="p">:</span>
+<a id="__codelineno-5-134" name="__codelineno-5-134" href="#configuration-__codelineno-5-134"></a>
+<a id="__codelineno-5-135" name="__codelineno-5-135" href="#configuration-__codelineno-5-135"></a><span class="w">      </span><span class="nt">add_to_navigation</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<a id="__codelineno-5-136" name="__codelineno-5-136" href="#configuration-__codelineno-5-136"></a>
+<a id="__codelineno-5-137" name="__codelineno-5-137" href="#configuration-__codelineno-5-137"></a><span class="w">      </span><span class="nt">print_page_title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Print this guide</span>
 </code></pre></div>
 <h2 id="configuration-choose-plugins-for-the-content">Choose plugins for the content<a class="headerlink" href="#configuration-choose-plugins-for-the-content" title="Permanent link">&para;</a></h2>
 <p>Use <a href="https://lukasgeiter.github.io/mkdocs-awesome-nav/">awesome-nav</a> to keep the
@@ -1604,7 +1668,7 @@ the <a href="#topics">Topics</a> index. Keep <code>materialx/search</code> expli
 <code>plugins</code> list is present.</p>
 <p>The Python reference uses <a href="https://mkdocstrings.github.io/python/usage/">mkdocstrings</a>
 with source paths relative to the configuration file. Autorefs resolves links
-such as <a class="autorefs autorefs-internal" title="vexy_mkdocs_tools.cli.CLI" href="#source-api-vexy_mkdocs_tools.cli.CLI.clean">the CLI class</a>. Static source inspection
+such as <a class="autorefs autorefs-internal" title="vexy_mkdocs_tools.cli.CLI" href="#source-api-vexy_mkdocs_tools.cli.CLI.version">the CLI class</a>. Static source inspection
 keeps documentation builds independent of application services.</p>
 <p>Use codeinclude for code from maintained files and include-markdown for prose
 shared with the repository, as on the <a href="#changelog">changelog</a>. Print-site stays
@@ -1689,19 +1753,17 @@ change to what <code>vmt build</code> produces changes every one of those sites.
 that proves the new output is correct before you change the pipeline.</p>
 <h2 id="contributing-set-up-a-development-environment">Set up a development environment<a class="headerlink" href="#contributing-set-up-a-development-environment" title="Permanent link">&para;</a></h2>
 <ol>
-<li>
-<p>Clone the repository:</p>
+<li>Clone the repository:</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#contributing-__codelineno-0-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/vexyart/vexy-mkdocs-tools.git
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#contributing-__codelineno-0-2"></a><span class="nb">cd</span><span class="w"> </span>vexy-mkdocs-tools
 </code></pre></div>
-</li>
-<li>
-<p>Install the package and the development tools (<code>pytest</code>, <code>pytest-cov</code>,
-   <code>ruff</code>):</p>
+<ol>
+<li>Install the package and the development tools (<code>pytest</code>, <code>pytest-cov</code>,
+   <code>ruff</code>):</li>
+</ol>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#contributing-__codelineno-1-1"></a>uv<span class="w"> </span>sync<span class="w"> </span>--extra<span class="w"> </span>dev
 </code></pre></div>
-</li>
-</ol>
 <h2 id="contributing-run-the-checks">Run the checks<a class="headerlink" href="#contributing-run-the-checks" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#contributing-__codelineno-2-1"></a>uv<span class="w"> </span>run<span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>pytest<span class="w"> </span>-q
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#contributing-__codelineno-2-2"></a>uvx<span class="w"> </span>ruff<span class="w"> </span>check<span class="w"> </span>src<span class="w"> </span>tests
@@ -1863,7 +1925,9 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 
               <details class="mkdocstrings-source">
                 <summary>Source code in <code>vexy_mkdocs_tools/cli.py</code></summary>
-                <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-120">120</a></span>
+                <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-118">118</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-119">119</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-120">120</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-121">121</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-122">122</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-123">123</a></span>
@@ -1943,95 +2007,89 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 <span class="normal"><a href="#source-api-__codelineno-0-197">197</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-198">198</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-199">199</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-200">200</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-201">201</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-202">202</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-203">203</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-204">204</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-120" name="__codelineno-0-120"></a><span class="k">class</span><span class="w"> </span><span class="nc">CLI</span><span class="p">:</span>
-<a id="__codelineno-0-121" name="__codelineno-0-121"></a><span class="w">    </span><span class="sd">"""vexy-mkdocs-tools build orchestrator."""</span>
-<a id="__codelineno-0-122" name="__codelineno-0-122"></a>
-<a id="__codelineno-0-123" name="__codelineno-0-123"></a>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span>
-<a id="__codelineno-0-124" name="__codelineno-0-124"></a>        <span class="bp">self</span><span class="p">,</span>
-<a id="__codelineno-0-125" name="__codelineno-0-125"></a>        <span class="n">root</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-<a id="__codelineno-0-126" name="__codelineno-0-126"></a>        <span class="n">config</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-<a id="__codelineno-0-127" name="__codelineno-0-127"></a>        <span class="n">docs</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-<a id="__codelineno-0-128" name="__codelineno-0-128"></a>        <span class="n">src</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-<a id="__codelineno-0-129" name="__codelineno-0-129"></a>    <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-130" name="__codelineno-0-130"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">_root</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">root</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span> <span class="k">if</span> <span class="n">root</span> <span class="k">else</span> <span class="n">_find_repo_root</span><span class="p">()</span>
-<a id="__codelineno-0-131" name="__codelineno-0-131"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">_config</span> <span class="o">=</span> <span class="p">(</span>
-<a id="__codelineno-0-132" name="__codelineno-0-132"></a>            <span class="n">Path</span><span class="p">(</span><span class="n">config</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span> <span class="k">if</span> <span class="n">config</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span> <span class="o">/</span> <span class="s2">"mkdocs"</span> <span class="o">/</span> <span class="s2">"mkdocs.yml"</span>
-<a id="__codelineno-0-133" name="__codelineno-0-133"></a>        <span class="p">)</span>
-<a id="__codelineno-0-134" name="__codelineno-0-134"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">docs</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span> <span class="k">if</span> <span class="n">docs</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span> <span class="o">/</span> <span class="s2">"docs"</span>
-<a id="__codelineno-0-135" name="__codelineno-0-135"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">src</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span> <span class="k">if</span> <span class="n">src</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span> <span class="o">/</span> <span class="s2">"src_docs"</span> <span class="o">/</span> <span class="s2">"md"</span>
-<a id="__codelineno-0-136" name="__codelineno-0-136"></a>
-<a id="__codelineno-0-137" name="__codelineno-0-137"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">clean</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-138" name="__codelineno-0-138"></a><span class="w">        </span><span class="sd">"""Remove everything in docs/ except CNAME."""</span>
-<a id="__codelineno-0-139" name="__codelineno-0-139"></a>        <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
-<a id="__codelineno-0-140" name="__codelineno-0-140"></a>        <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-0-141" name="__codelineno-0-141"></a>            <span class="n">_clean_docs</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">)</span>
-<a id="__codelineno-0-142" name="__codelineno-0-142"></a>        <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-143" name="__codelineno-0-143"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
-<a id="__codelineno-0-144" name="__codelineno-0-144"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-145" name="__codelineno-0-145"></a>
-<a id="__codelineno-0-146" name="__codelineno-0-146"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">format</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-147" name="__codelineno-0-147"></a><span class="w">        </span><span class="sd">"""Format src_docs/md/ in place via Flowmark."""</span>
-<a id="__codelineno-0-148" name="__codelineno-0-148"></a>        <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
-<a id="__codelineno-0-149" name="__codelineno-0-149"></a>        <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-0-150" name="__codelineno-0-150"></a>            <span class="n">_format_with_flowmark</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
-<a id="__codelineno-0-151" name="__codelineno-0-151"></a>        <span class="k">except</span> <span class="p">(</span><span class="n">BuildError</span><span class="p">,</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span><span class="p">)</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-152" name="__codelineno-0-152"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
-<a id="__codelineno-0-153" name="__codelineno-0-153"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-154" name="__codelineno-0-154"></a>
-<a id="__codelineno-0-155" name="__codelineno-0-155"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">build</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">no_format</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-156" name="__codelineno-0-156"></a><span class="w">        </span><span class="sd">"""Run full pipeline: format → clean → properdocs build → write .nojekyll."""</span>
-<a id="__codelineno-0-157" name="__codelineno-0-157"></a>        <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
-<a id="__codelineno-0-158" name="__codelineno-0-158"></a>        <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-0-159" name="__codelineno-0-159"></a>            <span class="k">if</span> <span class="ow">not</span> <span class="n">no_format</span><span class="p">:</span>
-<a id="__codelineno-0-160" name="__codelineno-0-160"></a>                <span class="n">_format_with_flowmark</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
-<a id="__codelineno-0-161" name="__codelineno-0-161"></a>            <span class="n">_clean_docs</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">)</span>
-<a id="__codelineno-0-162" name="__codelineno-0-162"></a>            <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
-<a id="__codelineno-0-163" name="__codelineno-0-163"></a>                <span class="k">raise</span> <span class="n">BuildError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mkdocs config missing: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<a id="__codelineno-0-164" name="__codelineno-0-164"></a>            <span class="n">_run</span><span class="p">(</span>
-<a id="__codelineno-0-165" name="__codelineno-0-165"></a>                <span class="p">[</span>
-<a id="__codelineno-0-166" name="__codelineno-0-166"></a>                    <span class="s2">"properdocs"</span><span class="p">,</span>
-<a id="__codelineno-0-167" name="__codelineno-0-167"></a>                    <span class="s2">"build"</span><span class="p">,</span>
-<a id="__codelineno-0-168" name="__codelineno-0-168"></a>                    <span class="s2">"-f"</span><span class="p">,</span>
-<a id="__codelineno-0-169" name="__codelineno-0-169"></a>                    <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="p">),</span>
-<a id="__codelineno-0-170" name="__codelineno-0-170"></a>                    <span class="s2">"-d"</span><span class="p">,</span>
-<a id="__codelineno-0-171" name="__codelineno-0-171"></a>                    <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">),</span>
-<a id="__codelineno-0-172" name="__codelineno-0-172"></a>                <span class="p">],</span>
-<a id="__codelineno-0-173" name="__codelineno-0-173"></a>                <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">,</span>
-<a id="__codelineno-0-174" name="__codelineno-0-174"></a>            <span class="p">)</span>
-<a id="__codelineno-0-175" name="__codelineno-0-175"></a>            <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span> <span class="o">/</span> <span class="s2">".nojekyll"</span><span class="p">)</span><span class="o">.</span><span class="n">touch</span><span class="p">()</span>
-<a id="__codelineno-0-176" name="__codelineno-0-176"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Build complete"</span><span class="p">)</span>
-<a id="__codelineno-0-177" name="__codelineno-0-177"></a>        <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-178" name="__codelineno-0-178"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
-<a id="__codelineno-0-179" name="__codelineno-0-179"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-180" name="__codelineno-0-180"></a>        <span class="k">except</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-181" name="__codelineno-0-181"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">"build failed (exit </span><span class="si">{</span><span class="n">exc</span><span class="o">.</span><span class="n">returncode</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
-<a id="__codelineno-0-182" name="__codelineno-0-182"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-183" name="__codelineno-0-183"></a>
-<a id="__codelineno-0-184" name="__codelineno-0-184"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">serve</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-185" name="__codelineno-0-185"></a><span class="w">        </span><span class="sd">"""Live-reload preview via properdocs serve."""</span>
-<a id="__codelineno-0-186" name="__codelineno-0-186"></a>        <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
-<a id="__codelineno-0-187" name="__codelineno-0-187"></a>        <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-0-188" name="__codelineno-0-188"></a>            <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
-<a id="__codelineno-0-189" name="__codelineno-0-189"></a>                <span class="k">raise</span> <span class="n">BuildError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mkdocs config missing: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<a id="__codelineno-0-190" name="__codelineno-0-190"></a>            <span class="n">_run</span><span class="p">([</span><span class="s2">"properdocs"</span><span class="p">,</span> <span class="s2">"serve"</span><span class="p">,</span> <span class="s2">"-f"</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="p">)],</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
-<a id="__codelineno-0-191" name="__codelineno-0-191"></a>        <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-192" name="__codelineno-0-192"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
-<a id="__codelineno-0-193" name="__codelineno-0-193"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-194" name="__codelineno-0-194"></a>        <span class="k">except</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-195" name="__codelineno-0-195"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">"properdocs serve failed (exit </span><span class="si">{</span><span class="n">exc</span><span class="o">.</span><span class="n">returncode</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
-<a id="__codelineno-0-196" name="__codelineno-0-196"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-197" name="__codelineno-0-197"></a>        <span class="k">except</span> <span class="ne">KeyboardInterrupt</span><span class="p">:</span>
-<a id="__codelineno-0-198" name="__codelineno-0-198"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Server stopped"</span><span class="p">)</span>
+<span class="normal"><a href="#source-api-__codelineno-0-200">200</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-118" name="__codelineno-0-118"></a><span class="k">class</span><span class="w"> </span><span class="nc">CLI</span><span class="p">:</span>
+<a id="__codelineno-0-119" name="__codelineno-0-119"></a><span class="w">    </span><span class="sd">"""vexy-mkdocs-tools build orchestrator."""</span>
+<a id="__codelineno-0-120" name="__codelineno-0-120"></a>
+<a id="__codelineno-0-121" name="__codelineno-0-121"></a>    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span>
+<a id="__codelineno-0-122" name="__codelineno-0-122"></a>        <span class="bp">self</span><span class="p">,</span>
+<a id="__codelineno-0-123" name="__codelineno-0-123"></a>        <span class="n">root</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-0-124" name="__codelineno-0-124"></a>        <span class="n">config</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-0-125" name="__codelineno-0-125"></a>        <span class="n">docs</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-0-126" name="__codelineno-0-126"></a>        <span class="n">src</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+<a id="__codelineno-0-127" name="__codelineno-0-127"></a>    <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-128" name="__codelineno-0-128"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">_root</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">root</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span> <span class="k">if</span> <span class="n">root</span> <span class="k">else</span> <span class="n">_find_repo_root</span><span class="p">()</span>
+<a id="__codelineno-0-129" name="__codelineno-0-129"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">_config</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">config</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span> <span class="k">if</span> <span class="n">config</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span> <span class="o">/</span> <span class="s2">"mkdocs"</span> <span class="o">/</span> <span class="s2">"mkdocs.yml"</span>
+<a id="__codelineno-0-130" name="__codelineno-0-130"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">docs</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span> <span class="k">if</span> <span class="n">docs</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span> <span class="o">/</span> <span class="s2">"docs"</span>
+<a id="__codelineno-0-131" name="__codelineno-0-131"></a>        <span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">src</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span> <span class="k">if</span> <span class="n">src</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span> <span class="o">/</span> <span class="s2">"src_docs"</span> <span class="o">/</span> <span class="s2">"md"</span>
+<a id="__codelineno-0-132" name="__codelineno-0-132"></a>
+<a id="__codelineno-0-133" name="__codelineno-0-133"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">clean</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-134" name="__codelineno-0-134"></a><span class="w">        </span><span class="sd">"""Remove everything in docs/ except CNAME."""</span>
+<a id="__codelineno-0-135" name="__codelineno-0-135"></a>        <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<a id="__codelineno-0-136" name="__codelineno-0-136"></a>        <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-137" name="__codelineno-0-137"></a>            <span class="n">_clean_docs</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">)</span>
+<a id="__codelineno-0-138" name="__codelineno-0-138"></a>        <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-139" name="__codelineno-0-139"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
+<a id="__codelineno-0-140" name="__codelineno-0-140"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-141" name="__codelineno-0-141"></a>
+<a id="__codelineno-0-142" name="__codelineno-0-142"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">format</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-143" name="__codelineno-0-143"></a><span class="w">        </span><span class="sd">"""Format src_docs/md/ in place via Flowmark."""</span>
+<a id="__codelineno-0-144" name="__codelineno-0-144"></a>        <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<a id="__codelineno-0-145" name="__codelineno-0-145"></a>        <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-146" name="__codelineno-0-146"></a>            <span class="n">_format_with_flowmark</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
+<a id="__codelineno-0-147" name="__codelineno-0-147"></a>        <span class="k">except</span> <span class="p">(</span><span class="n">BuildError</span><span class="p">,</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span><span class="p">)</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-148" name="__codelineno-0-148"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
+<a id="__codelineno-0-149" name="__codelineno-0-149"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-150" name="__codelineno-0-150"></a>
+<a id="__codelineno-0-151" name="__codelineno-0-151"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">build</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">no_format</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-152" name="__codelineno-0-152"></a><span class="w">        </span><span class="sd">"""Run full pipeline: format → clean → properdocs build → write .nojekyll."""</span>
+<a id="__codelineno-0-153" name="__codelineno-0-153"></a>        <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<a id="__codelineno-0-154" name="__codelineno-0-154"></a>        <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-155" name="__codelineno-0-155"></a>            <span class="k">if</span> <span class="ow">not</span> <span class="n">no_format</span><span class="p">:</span>
+<a id="__codelineno-0-156" name="__codelineno-0-156"></a>                <span class="n">_format_with_flowmark</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
+<a id="__codelineno-0-157" name="__codelineno-0-157"></a>            <span class="n">_clean_docs</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">)</span>
+<a id="__codelineno-0-158" name="__codelineno-0-158"></a>            <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
+<a id="__codelineno-0-159" name="__codelineno-0-159"></a>                <span class="k">raise</span> <span class="n">BuildError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mkdocs config missing: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-0-160" name="__codelineno-0-160"></a>            <span class="n">_run</span><span class="p">(</span>
+<a id="__codelineno-0-161" name="__codelineno-0-161"></a>                <span class="p">[</span>
+<a id="__codelineno-0-162" name="__codelineno-0-162"></a>                    <span class="s2">"properdocs"</span><span class="p">,</span>
+<a id="__codelineno-0-163" name="__codelineno-0-163"></a>                    <span class="s2">"build"</span><span class="p">,</span>
+<a id="__codelineno-0-164" name="__codelineno-0-164"></a>                    <span class="s2">"-f"</span><span class="p">,</span>
+<a id="__codelineno-0-165" name="__codelineno-0-165"></a>                    <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="p">),</span>
+<a id="__codelineno-0-166" name="__codelineno-0-166"></a>                    <span class="s2">"-d"</span><span class="p">,</span>
+<a id="__codelineno-0-167" name="__codelineno-0-167"></a>                    <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">),</span>
+<a id="__codelineno-0-168" name="__codelineno-0-168"></a>                <span class="p">],</span>
+<a id="__codelineno-0-169" name="__codelineno-0-169"></a>                <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">,</span>
+<a id="__codelineno-0-170" name="__codelineno-0-170"></a>            <span class="p">)</span>
+<a id="__codelineno-0-171" name="__codelineno-0-171"></a>            <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span> <span class="o">/</span> <span class="s2">".nojekyll"</span><span class="p">)</span><span class="o">.</span><span class="n">touch</span><span class="p">()</span>
+<a id="__codelineno-0-172" name="__codelineno-0-172"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Build complete"</span><span class="p">)</span>
+<a id="__codelineno-0-173" name="__codelineno-0-173"></a>        <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-174" name="__codelineno-0-174"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
+<a id="__codelineno-0-175" name="__codelineno-0-175"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-176" name="__codelineno-0-176"></a>        <span class="k">except</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-177" name="__codelineno-0-177"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">"build failed (exit </span><span class="si">{</span><span class="n">exc</span><span class="o">.</span><span class="n">returncode</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+<a id="__codelineno-0-178" name="__codelineno-0-178"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-179" name="__codelineno-0-179"></a>
+<a id="__codelineno-0-180" name="__codelineno-0-180"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">serve</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-181" name="__codelineno-0-181"></a><span class="w">        </span><span class="sd">"""Live-reload preview via properdocs serve."""</span>
+<a id="__codelineno-0-182" name="__codelineno-0-182"></a>        <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<a id="__codelineno-0-183" name="__codelineno-0-183"></a>        <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-184" name="__codelineno-0-184"></a>            <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
+<a id="__codelineno-0-185" name="__codelineno-0-185"></a>                <span class="k">raise</span> <span class="n">BuildError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mkdocs config missing: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-0-186" name="__codelineno-0-186"></a>            <span class="n">_run</span><span class="p">([</span><span class="s2">"properdocs"</span><span class="p">,</span> <span class="s2">"serve"</span><span class="p">,</span> <span class="s2">"-f"</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="p">)],</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
+<a id="__codelineno-0-187" name="__codelineno-0-187"></a>        <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-188" name="__codelineno-0-188"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
+<a id="__codelineno-0-189" name="__codelineno-0-189"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-190" name="__codelineno-0-190"></a>        <span class="k">except</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-191" name="__codelineno-0-191"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">"properdocs serve failed (exit </span><span class="si">{</span><span class="n">exc</span><span class="o">.</span><span class="n">returncode</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+<a id="__codelineno-0-192" name="__codelineno-0-192"></a>            <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-193" name="__codelineno-0-193"></a>        <span class="k">except</span> <span class="ne">KeyboardInterrupt</span><span class="p">:</span>
+<a id="__codelineno-0-194" name="__codelineno-0-194"></a>            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Server stopped"</span><span class="p">)</span>
+<a id="__codelineno-0-195" name="__codelineno-0-195"></a>
+<a id="__codelineno-0-196" name="__codelineno-0-196"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">version</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-197" name="__codelineno-0-197"></a><span class="w">        </span><span class="sd">"""Print the installed package version."""</span>
+<a id="__codelineno-0-198" name="__codelineno-0-198"></a>        <span class="kn">from</span><span class="w"> </span><span class="nn">vexy_mkdocs_tools</span><span class="w"> </span><span class="kn">import</span> <span class="n">__version__</span>
 <a id="__codelineno-0-199" name="__codelineno-0-199"></a>
-<a id="__codelineno-0-200" name="__codelineno-0-200"></a>    <span class="k">def</span><span class="w"> </span><span class="nf">version</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-201" name="__codelineno-0-201"></a><span class="w">        </span><span class="sd">"""Print the installed package version."""</span>
-<a id="__codelineno-0-202" name="__codelineno-0-202"></a>        <span class="kn">from</span><span class="w"> </span><span class="nn">vexy_mkdocs_tools</span><span class="w"> </span><span class="kn">import</span> <span class="n">__version__</span>
-<a id="__codelineno-0-203" name="__codelineno-0-203"></a>
-<a id="__codelineno-0-204" name="__codelineno-0-204"></a>        <span class="nb">print</span><span class="p">(</span><span class="n">__version__</span><span class="p">)</span>
+<a id="__codelineno-0-200" name="__codelineno-0-200"></a>        <span class="nb">print</span><span class="p">(</span><span class="n">__version__</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
               </details>
 
@@ -2064,7 +2122,11 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 
             <details class="mkdocstrings-source">
               <summary>Source code in <code>vexy_mkdocs_tools/cli.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-155">155</a></span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-151">151</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-152">152</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-153">153</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-154">154</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-155">155</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-156">156</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-157">157</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-158">158</a></span>
@@ -2087,38 +2149,34 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 <span class="normal"><a href="#source-api-__codelineno-0-175">175</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-176">176</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-177">177</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-178">178</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-179">179</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-180">180</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-181">181</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-182">182</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-155" name="__codelineno-0-155"></a><span class="k">def</span><span class="w"> </span><span class="nf">build</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">no_format</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-156" name="__codelineno-0-156"></a><span class="w">    </span><span class="sd">"""Run full pipeline: format → clean → properdocs build → write .nojekyll."""</span>
-<a id="__codelineno-0-157" name="__codelineno-0-157"></a>    <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
-<a id="__codelineno-0-158" name="__codelineno-0-158"></a>    <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-0-159" name="__codelineno-0-159"></a>        <span class="k">if</span> <span class="ow">not</span> <span class="n">no_format</span><span class="p">:</span>
-<a id="__codelineno-0-160" name="__codelineno-0-160"></a>            <span class="n">_format_with_flowmark</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
-<a id="__codelineno-0-161" name="__codelineno-0-161"></a>        <span class="n">_clean_docs</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">)</span>
-<a id="__codelineno-0-162" name="__codelineno-0-162"></a>        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
-<a id="__codelineno-0-163" name="__codelineno-0-163"></a>            <span class="k">raise</span> <span class="n">BuildError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mkdocs config missing: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<a id="__codelineno-0-164" name="__codelineno-0-164"></a>        <span class="n">_run</span><span class="p">(</span>
-<a id="__codelineno-0-165" name="__codelineno-0-165"></a>            <span class="p">[</span>
-<a id="__codelineno-0-166" name="__codelineno-0-166"></a>                <span class="s2">"properdocs"</span><span class="p">,</span>
-<a id="__codelineno-0-167" name="__codelineno-0-167"></a>                <span class="s2">"build"</span><span class="p">,</span>
-<a id="__codelineno-0-168" name="__codelineno-0-168"></a>                <span class="s2">"-f"</span><span class="p">,</span>
-<a id="__codelineno-0-169" name="__codelineno-0-169"></a>                <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="p">),</span>
-<a id="__codelineno-0-170" name="__codelineno-0-170"></a>                <span class="s2">"-d"</span><span class="p">,</span>
-<a id="__codelineno-0-171" name="__codelineno-0-171"></a>                <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">),</span>
-<a id="__codelineno-0-172" name="__codelineno-0-172"></a>            <span class="p">],</span>
-<a id="__codelineno-0-173" name="__codelineno-0-173"></a>            <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">,</span>
-<a id="__codelineno-0-174" name="__codelineno-0-174"></a>        <span class="p">)</span>
-<a id="__codelineno-0-175" name="__codelineno-0-175"></a>        <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span> <span class="o">/</span> <span class="s2">".nojekyll"</span><span class="p">)</span><span class="o">.</span><span class="n">touch</span><span class="p">()</span>
-<a id="__codelineno-0-176" name="__codelineno-0-176"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Build complete"</span><span class="p">)</span>
-<a id="__codelineno-0-177" name="__codelineno-0-177"></a>    <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-178" name="__codelineno-0-178"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
-<a id="__codelineno-0-179" name="__codelineno-0-179"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-180" name="__codelineno-0-180"></a>    <span class="k">except</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-181" name="__codelineno-0-181"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">"build failed (exit </span><span class="si">{</span><span class="n">exc</span><span class="o">.</span><span class="n">returncode</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
-<a id="__codelineno-0-182" name="__codelineno-0-182"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="normal"><a href="#source-api-__codelineno-0-178">178</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-151" name="__codelineno-0-151"></a><span class="k">def</span><span class="w"> </span><span class="nf">build</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">no_format</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-152" name="__codelineno-0-152"></a><span class="w">    </span><span class="sd">"""Run full pipeline: format → clean → properdocs build → write .nojekyll."""</span>
+<a id="__codelineno-0-153" name="__codelineno-0-153"></a>    <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<a id="__codelineno-0-154" name="__codelineno-0-154"></a>    <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-155" name="__codelineno-0-155"></a>        <span class="k">if</span> <span class="ow">not</span> <span class="n">no_format</span><span class="p">:</span>
+<a id="__codelineno-0-156" name="__codelineno-0-156"></a>            <span class="n">_format_with_flowmark</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
+<a id="__codelineno-0-157" name="__codelineno-0-157"></a>        <span class="n">_clean_docs</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">)</span>
+<a id="__codelineno-0-158" name="__codelineno-0-158"></a>        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
+<a id="__codelineno-0-159" name="__codelineno-0-159"></a>            <span class="k">raise</span> <span class="n">BuildError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mkdocs config missing: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-0-160" name="__codelineno-0-160"></a>        <span class="n">_run</span><span class="p">(</span>
+<a id="__codelineno-0-161" name="__codelineno-0-161"></a>            <span class="p">[</span>
+<a id="__codelineno-0-162" name="__codelineno-0-162"></a>                <span class="s2">"properdocs"</span><span class="p">,</span>
+<a id="__codelineno-0-163" name="__codelineno-0-163"></a>                <span class="s2">"build"</span><span class="p">,</span>
+<a id="__codelineno-0-164" name="__codelineno-0-164"></a>                <span class="s2">"-f"</span><span class="p">,</span>
+<a id="__codelineno-0-165" name="__codelineno-0-165"></a>                <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="p">),</span>
+<a id="__codelineno-0-166" name="__codelineno-0-166"></a>                <span class="s2">"-d"</span><span class="p">,</span>
+<a id="__codelineno-0-167" name="__codelineno-0-167"></a>                <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">),</span>
+<a id="__codelineno-0-168" name="__codelineno-0-168"></a>            <span class="p">],</span>
+<a id="__codelineno-0-169" name="__codelineno-0-169"></a>            <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">,</span>
+<a id="__codelineno-0-170" name="__codelineno-0-170"></a>        <span class="p">)</span>
+<a id="__codelineno-0-171" name="__codelineno-0-171"></a>        <span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span> <span class="o">/</span> <span class="s2">".nojekyll"</span><span class="p">)</span><span class="o">.</span><span class="n">touch</span><span class="p">()</span>
+<a id="__codelineno-0-172" name="__codelineno-0-172"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Build complete"</span><span class="p">)</span>
+<a id="__codelineno-0-173" name="__codelineno-0-173"></a>    <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-174" name="__codelineno-0-174"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
+<a id="__codelineno-0-175" name="__codelineno-0-175"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-176" name="__codelineno-0-176"></a>    <span class="k">except</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-177" name="__codelineno-0-177"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">"build failed (exit </span><span class="si">{</span><span class="n">exc</span><span class="o">.</span><span class="n">returncode</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+<a id="__codelineno-0-178" name="__codelineno-0-178"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -2141,21 +2199,21 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 
             <details class="mkdocstrings-source">
               <summary>Source code in <code>vexy_mkdocs_tools/cli.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-137">137</a></span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-133">133</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-134">134</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-135">135</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-136">136</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-137">137</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-138">138</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-139">139</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-140">140</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-141">141</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-142">142</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-143">143</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-144">144</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-137" name="__codelineno-0-137"></a><span class="k">def</span><span class="w"> </span><span class="nf">clean</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-138" name="__codelineno-0-138"></a><span class="w">    </span><span class="sd">"""Remove everything in docs/ except CNAME."""</span>
-<a id="__codelineno-0-139" name="__codelineno-0-139"></a>    <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
-<a id="__codelineno-0-140" name="__codelineno-0-140"></a>    <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-0-141" name="__codelineno-0-141"></a>        <span class="n">_clean_docs</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">)</span>
-<a id="__codelineno-0-142" name="__codelineno-0-142"></a>    <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-143" name="__codelineno-0-143"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
-<a id="__codelineno-0-144" name="__codelineno-0-144"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="normal"><a href="#source-api-__codelineno-0-140">140</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-133" name="__codelineno-0-133"></a><span class="k">def</span><span class="w"> </span><span class="nf">clean</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-134" name="__codelineno-0-134"></a><span class="w">    </span><span class="sd">"""Remove everything in docs/ except CNAME."""</span>
+<a id="__codelineno-0-135" name="__codelineno-0-135"></a>    <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<a id="__codelineno-0-136" name="__codelineno-0-136"></a>    <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-137" name="__codelineno-0-137"></a>        <span class="n">_clean_docs</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_docs_dir</span><span class="p">)</span>
+<a id="__codelineno-0-138" name="__codelineno-0-138"></a>    <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-139" name="__codelineno-0-139"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
+<a id="__codelineno-0-140" name="__codelineno-0-140"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -2178,21 +2236,21 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 
             <details class="mkdocstrings-source">
               <summary>Source code in <code>vexy_mkdocs_tools/cli.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-146">146</a></span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-142">142</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-143">143</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-144">144</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-145">145</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-146">146</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-147">147</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-148">148</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-149">149</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-150">150</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-151">151</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-152">152</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-153">153</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-146" name="__codelineno-0-146"></a><span class="k">def</span><span class="w"> </span><span class="nf">format</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-147" name="__codelineno-0-147"></a><span class="w">    </span><span class="sd">"""Format src_docs/md/ in place via Flowmark."""</span>
-<a id="__codelineno-0-148" name="__codelineno-0-148"></a>    <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
-<a id="__codelineno-0-149" name="__codelineno-0-149"></a>    <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-0-150" name="__codelineno-0-150"></a>        <span class="n">_format_with_flowmark</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
-<a id="__codelineno-0-151" name="__codelineno-0-151"></a>    <span class="k">except</span> <span class="p">(</span><span class="n">BuildError</span><span class="p">,</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span><span class="p">)</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-152" name="__codelineno-0-152"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
-<a id="__codelineno-0-153" name="__codelineno-0-153"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="normal"><a href="#source-api-__codelineno-0-149">149</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-142" name="__codelineno-0-142"></a><span class="k">def</span><span class="w"> </span><span class="nf">format</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-143" name="__codelineno-0-143"></a><span class="w">    </span><span class="sd">"""Format src_docs/md/ in place via Flowmark."""</span>
+<a id="__codelineno-0-144" name="__codelineno-0-144"></a>    <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<a id="__codelineno-0-145" name="__codelineno-0-145"></a>    <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-146" name="__codelineno-0-146"></a>        <span class="n">_format_with_flowmark</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_src_docs_dir</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
+<a id="__codelineno-0-147" name="__codelineno-0-147"></a>    <span class="k">except</span> <span class="p">(</span><span class="n">BuildError</span><span class="p">,</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span><span class="p">)</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-148" name="__codelineno-0-148"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
+<a id="__codelineno-0-149" name="__codelineno-0-149"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -2215,7 +2273,11 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 
             <details class="mkdocstrings-source">
               <summary>Source code in <code>vexy_mkdocs_tools/cli.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-184">184</a></span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-180">180</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-181">181</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-182">182</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-183">183</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-184">184</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-185">185</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-186">186</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-187">187</a></span>
@@ -2225,25 +2287,21 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 <span class="normal"><a href="#source-api-__codelineno-0-191">191</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-192">192</a></span>
 <span class="normal"><a href="#source-api-__codelineno-0-193">193</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-194">194</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-195">195</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-196">196</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-197">197</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-198">198</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-184" name="__codelineno-0-184"></a><span class="k">def</span><span class="w"> </span><span class="nf">serve</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-185" name="__codelineno-0-185"></a><span class="w">    </span><span class="sd">"""Live-reload preview via properdocs serve."""</span>
-<a id="__codelineno-0-186" name="__codelineno-0-186"></a>    <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
-<a id="__codelineno-0-187" name="__codelineno-0-187"></a>    <span class="k">try</span><span class="p">:</span>
-<a id="__codelineno-0-188" name="__codelineno-0-188"></a>        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
-<a id="__codelineno-0-189" name="__codelineno-0-189"></a>            <span class="k">raise</span> <span class="n">BuildError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mkdocs config missing: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<a id="__codelineno-0-190" name="__codelineno-0-190"></a>        <span class="n">_run</span><span class="p">([</span><span class="s2">"properdocs"</span><span class="p">,</span> <span class="s2">"serve"</span><span class="p">,</span> <span class="s2">"-f"</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="p">)],</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
-<a id="__codelineno-0-191" name="__codelineno-0-191"></a>    <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-192" name="__codelineno-0-192"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
-<a id="__codelineno-0-193" name="__codelineno-0-193"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-194" name="__codelineno-0-194"></a>    <span class="k">except</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
-<a id="__codelineno-0-195" name="__codelineno-0-195"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">"properdocs serve failed (exit </span><span class="si">{</span><span class="n">exc</span><span class="o">.</span><span class="n">returncode</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
-<a id="__codelineno-0-196" name="__codelineno-0-196"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-<a id="__codelineno-0-197" name="__codelineno-0-197"></a>    <span class="k">except</span> <span class="ne">KeyboardInterrupt</span><span class="p">:</span>
-<a id="__codelineno-0-198" name="__codelineno-0-198"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Server stopped"</span><span class="p">)</span>
+<span class="normal"><a href="#source-api-__codelineno-0-194">194</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-180" name="__codelineno-0-180"></a><span class="k">def</span><span class="w"> </span><span class="nf">serve</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-181" name="__codelineno-0-181"></a><span class="w">    </span><span class="sd">"""Live-reload preview via properdocs serve."""</span>
+<a id="__codelineno-0-182" name="__codelineno-0-182"></a>    <span class="n">_configure_logging</span><span class="p">(</span><span class="n">verbose</span><span class="p">)</span>
+<a id="__codelineno-0-183" name="__codelineno-0-183"></a>    <span class="k">try</span><span class="p">:</span>
+<a id="__codelineno-0-184" name="__codelineno-0-184"></a>        <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="o">.</span><span class="n">is_file</span><span class="p">():</span>
+<a id="__codelineno-0-185" name="__codelineno-0-185"></a>            <span class="k">raise</span> <span class="n">BuildError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"mkdocs config missing: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<a id="__codelineno-0-186" name="__codelineno-0-186"></a>        <span class="n">_run</span><span class="p">([</span><span class="s2">"properdocs"</span><span class="p">,</span> <span class="s2">"serve"</span><span class="p">,</span> <span class="s2">"-f"</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">_config</span><span class="p">)],</span> <span class="bp">self</span><span class="o">.</span><span class="n">_root</span><span class="p">)</span>
+<a id="__codelineno-0-187" name="__codelineno-0-187"></a>    <span class="k">except</span> <span class="n">BuildError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-188" name="__codelineno-0-188"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">exc</span><span class="p">))</span>
+<a id="__codelineno-0-189" name="__codelineno-0-189"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-190" name="__codelineno-0-190"></a>    <span class="k">except</span> <span class="n">subprocess</span><span class="o">.</span><span class="n">CalledProcessError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+<a id="__codelineno-0-191" name="__codelineno-0-191"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">"properdocs serve failed (exit </span><span class="si">{</span><span class="n">exc</span><span class="o">.</span><span class="n">returncode</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+<a id="__codelineno-0-192" name="__codelineno-0-192"></a>        <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<a id="__codelineno-0-193" name="__codelineno-0-193"></a>    <span class="k">except</span> <span class="ne">KeyboardInterrupt</span><span class="p">:</span>
+<a id="__codelineno-0-194" name="__codelineno-0-194"></a>        <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Server stopped"</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>
@@ -2266,15 +2324,15 @@ release. The upload uses <code>skip-existing: true</code>, so it does not fail w
 
             <details class="mkdocstrings-source">
               <summary>Source code in <code>vexy_mkdocs_tools/cli.py</code></summary>
-              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-200">200</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-201">201</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-202">202</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-203">203</a></span>
-<span class="normal"><a href="#source-api-__codelineno-0-204">204</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-200" name="__codelineno-0-200"></a><span class="k">def</span><span class="w"> </span><span class="nf">version</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
-<a id="__codelineno-0-201" name="__codelineno-0-201"></a><span class="w">    </span><span class="sd">"""Print the installed package version."""</span>
-<a id="__codelineno-0-202" name="__codelineno-0-202"></a>    <span class="kn">from</span><span class="w"> </span><span class="nn">vexy_mkdocs_tools</span><span class="w"> </span><span class="kn">import</span> <span class="n">__version__</span>
-<a id="__codelineno-0-203" name="__codelineno-0-203"></a>
-<a id="__codelineno-0-204" name="__codelineno-0-204"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">__version__</span><span class="p">)</span>
+              <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#source-api-__codelineno-0-196">196</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-197">197</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-198">198</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-199">199</a></span>
+<span class="normal"><a href="#source-api-__codelineno-0-200">200</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-196" name="__codelineno-0-196"></a><span class="k">def</span><span class="w"> </span><span class="nf">version</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+<a id="__codelineno-0-197" name="__codelineno-0-197"></a><span class="w">    </span><span class="sd">"""Print the installed package version."""</span>
+<a id="__codelineno-0-198" name="__codelineno-0-198"></a>    <span class="kn">from</span><span class="w"> </span><span class="nn">vexy_mkdocs_tools</span><span class="w"> </span><span class="kn">import</span> <span class="n">__version__</span>
+<a id="__codelineno-0-199" name="__codelineno-0-199"></a>
+<a id="__codelineno-0-200" name="__codelineno-0-200"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">__version__</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
             </details>
     </div>

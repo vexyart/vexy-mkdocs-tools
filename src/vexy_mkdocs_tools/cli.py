@@ -49,9 +49,7 @@ def _find_repo_root(start: Path | None = None) -> Path:
     """Walk up until we find a dir containing both `mkdocs/mkdocs.yml` and `src_docs`."""
     cur = (start or Path.cwd()).resolve()
     for candidate in [cur, *cur.parents]:
-        if (candidate / "mkdocs" / "mkdocs.yml").is_file() and (
-            candidate / "src_docs"
-        ).is_dir():
+        if (candidate / "mkdocs" / "mkdocs.yml").is_file() and (candidate / "src_docs").is_dir():
             return candidate
     raise BuildError(
         "cannot locate site root (no mkdocs/mkdocs.yml + src_docs/ found "
@@ -128,9 +126,7 @@ class CLI:
         src: str | None = None,
     ) -> None:
         self._root = Path(root).resolve() if root else _find_repo_root()
-        self._config = (
-            Path(config).resolve() if config else self._root / "mkdocs" / "mkdocs.yml"
-        )
+        self._config = Path(config).resolve() if config else self._root / "mkdocs" / "mkdocs.yml"
         self._docs_dir = Path(docs).resolve() if docs else self._root / "docs"
         self._src_docs_dir = Path(src).resolve() if src else self._root / "src_docs" / "md"
 

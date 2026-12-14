@@ -50,20 +50,20 @@ for one prints a hint such as `pip install properdocs-theme-mkdocs`.
 
 These plugin names are available after installing `vexy-mkdocs-tools`:
 
-| Plugin name | Package |
-|---|---|
-| `materialx/search`, `materialx/meta`, `materialx/tags` | `mkdocs-materialx` |
-| `materialx/blog`, `materialx/group`, `materialx/info`, `materialx/meta`, `materialx/offline`, `materialx/optimize`, `materialx/privacy`, `materialx/search`, `materialx/social`, `materialx/tags` | `mkdocs-materialx` |
-| `awesome-nav` | `mkdocs-awesome-nav` |
-| `include-markdown` | `mkdocs-include-markdown-plugin` |
-| `llmstxt` | `mkdocs-llmstxt` |
-| `copy-to-llm` | `mkdocs-copy-to-llm` |
-| `rss` | `mkdocs-rss-plugin` |
-| `mkdocstrings` (Python handler) | `mkdocstrings[python]` |
-| `autorefs` | `mkdocs-autorefs` |
-| `codeinclude` | `mkdocs-codeinclude-plugin` |
-| `print-site` | `mkdocs-print-site-plugin` |
-| `document-dates` | `mkdocs-document-dates`, installed as a dependency of `mkdocs-materialx` |
+| Plugin name                                                                                                                                                                                       | Package                                                                  |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| `materialx/search`, `materialx/meta`, `materialx/tags`                                                                                                                                            | `mkdocs-materialx`                                                       |
+| `materialx/blog`, `materialx/group`, `materialx/info`, `materialx/meta`, `materialx/offline`, `materialx/optimize`, `materialx/privacy`, `materialx/search`, `materialx/social`, `materialx/tags` | `mkdocs-materialx`                                                       |
+| `awesome-nav`                                                                                                                                                                                     | `mkdocs-awesome-nav`                                                     |
+| `include-markdown`                                                                                                                                                                                | `mkdocs-include-markdown-plugin`                                         |
+| `llmstxt`                                                                                                                                                                                         | `mkdocs-llmstxt`                                                         |
+| `copy-to-llm`                                                                                                                                                                                     | `mkdocs-copy-to-llm`                                                     |
+| `rss`                                                                                                                                                                                             | `mkdocs-rss-plugin`                                                      |
+| `mkdocstrings` (Python handler)                                                                                                                                                                   | `mkdocstrings[python]`                                                   |
+| `autorefs`                                                                                                                                                                                        | `mkdocs-autorefs`                                                        |
+| `codeinclude`                                                                                                                                                                                     | `mkdocs-codeinclude-plugin`                                              |
+| `print-site`                                                                                                                                                                                      | `mkdocs-print-site-plugin`                                               |
+| `document-dates`                                                                                                                                                                                  | `mkdocs-document-dates`, installed as a dependency of `mkdocs-materialx` |
 
 List them in the usual way:
 
@@ -113,18 +113,20 @@ nav:
 ```
 
 !!! note
-    Some plugins need options before they run. For example, `llmstxt` without a
-    `sections` option stops the build with
-    `Plugin 'llmstxt' option 'sections': Required configuration not provided.`
-    Check each plugin's documentation; `vmt` passes the file to ProperDocs
-    unchanged.
+Some plugins need options before they run. For example, `llmstxt` without a
+`sections` option stops the build with
+`Plugin 'llmstxt' option 'sections': Required configuration not provided.`
+Check each plugin's documentation; `vmt` passes the file to ProperDocs
+unchanged.
 
 ## The configuration used by this site
 
 This code block is read from the actual site configuration at build time:
 
 <!--codeinclude-->
+
 [Site configuration](../mkdocs.yml)
+
 <!--/codeinclude-->
 
 ## Choose plugins for the content

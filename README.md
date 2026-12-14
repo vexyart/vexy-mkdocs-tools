@@ -28,14 +28,14 @@ uvx --with flowmark vexy-mkdocs-tools build
 
 ## Commands
 
-| Command | What it does |
-|---|---|
-| `vmt build` | Flowmark-format `src_docs/md/` (if available) → wipe `docs/` (preserving `CNAME`) → `properdocs build` → write `.nojekyll` |
-| `vmt build --no-format` | Skip the Flowmark step |
-| `vmt serve` | `properdocs serve` with the same config |
-| `vmt clean` | Wipe `docs/` (preserving `CNAME`) without rebuilding |
-| `vmt format` | Run Flowmark in place over `src_docs/md/` |
-| `vmt version` | Print installed version |
+| Command                 | What it does                                                                                                               |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `vmt build`             | Flowmark-format `src_docs/md/` (if available) → wipe `docs/` (preserving `CNAME`) → `properdocs build` → write `.nojekyll` |
+| `vmt build --no-format` | Skip the Flowmark step                                                                                                     |
+| `vmt serve`             | `properdocs serve` with the same config                                                                                    |
+| `vmt clean`             | Wipe `docs/` (preserving `CNAME`) without rebuilding                                                                       |
+| `vmt format`            | Run Flowmark in place over `src_docs/md/`                                                                                  |
+| `vmt version`           | Print installed version                                                                                                    |
 
 `vexy-mkdocs-tools` and `vmt` are aliases.
 

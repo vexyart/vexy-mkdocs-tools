@@ -8,17 +8,17 @@ that proves the new output is correct before you change the pipeline.
 
 1. Clone the repository:
 
-    ```bash
-    git clone https://github.com/vexyart/vexy-mkdocs-tools.git
-    cd vexy-mkdocs-tools
-    ```
+   ```bash
+   git clone https://github.com/vexyart/vexy-mkdocs-tools.git
+   cd vexy-mkdocs-tools
+   ```
 
-2. Install the package and the development tools (`pytest`, `pytest-cov`,
+1. Install the package and the development tools (`pytest`, `pytest-cov`,
    `ruff`):
 
-    ```bash
-    uv sync --extra dev
-    ```
+   ```bash
+   uv sync --extra dev
+   ```
 
 ## Run the checks
 
@@ -42,12 +42,12 @@ Python 3.12 and 3.13 for every push and pull request to `main`.
 
 ## Code layout
 
-| File | Contents |
-|---|---|
-| `src/vexy_mkdocs_tools/cli.py` | The whole tool: the `CLI` class with `build`, `serve`, `clean`, `format` and `version`, plus helper functions |
-| `src/vexy_mkdocs_tools/__init__.py` | Exposes `__version__` |
-| `src/vexy_mkdocs_tools/__main__.py` | Lets `python -m vexy_mkdocs_tools` run the tool |
-| `src/vexy_mkdocs_tools/__version__.py` | Written by `hatch-vcs` at build time; ignored by git |
+| File                                   | Contents                                                                                                      |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| `src/vexy_mkdocs_tools/cli.py`         | The whole tool: the `CLI` class with `build`, `serve`, `clean`, `format` and `version`, plus helper functions |
+| `src/vexy_mkdocs_tools/__init__.py`    | Exposes `__version__`                                                                                         |
+| `src/vexy_mkdocs_tools/__main__.py`    | Lets `python -m vexy_mkdocs_tools` run the tool                                                               |
+| `src/vexy_mkdocs_tools/__version__.py` | Written by `hatch-vcs` at build time; ignored by git                                                          |
 
 Every source file starts with a `this_file:` comment that gives its path.
 
@@ -77,8 +77,8 @@ The version comes from the latest `vX.Y.Z` git tag through `hatch-vcs`.
 `./publish.sh` releases from a local machine:
 
 1. `uvx gitnextver` commits pending changes, tags the next `vX.Y.Z` and pushes.
-2. `./build.sh package` builds the wheel and source distribution.
-3. `uv publish dist/*` uploads them. It needs `UV_PUBLISH_TOKEN` or another
+1. `./build.sh package` builds the wheel and source distribution.
+1. `uv publish dist/*` uploads them. It needs `UV_PUBLISH_TOKEN` or another
    `uv publish` credential.
 
 The pushed tag also starts `.github/workflows/release.yml`. It lints, tests and

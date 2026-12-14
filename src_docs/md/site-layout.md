@@ -16,11 +16,11 @@ that structure and how the tool finds it.
 └── docs/               # --docs: build output
 ```
 
-| Path | Role | Flag to change it |
-|---|---|---|
-| `mkdocs/mkdocs.yml` | ProperDocs configuration | `--config` |
-| `src_docs/md/` | Markdown source; Flowmark formats this folder | `--src` |
-| `docs/` | Generated site; GitHub Pages serves it | `--docs` |
+| Path                | Role                                          | Flag to change it |
+| ------------------- | --------------------------------------------- | ----------------- |
+| `mkdocs/mkdocs.yml` | ProperDocs configuration                      | `--config`        |
+| `src_docs/md/`      | Markdown source; Flowmark formats this folder | `--src`           |
+| `docs/`             | Generated site; GitHub Pages serves it        | `--docs`          |
 
 ## How the site root is found
 

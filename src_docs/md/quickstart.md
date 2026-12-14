@@ -11,37 +11,37 @@ This page creates a new documentation site and builds it with `vmt`.
 
 1. Create the three folders the tool expects:
 
-    ```bash
-    mkdir -p my-site/mkdocs my-site/src_docs/md my-site/docs
-    cd my-site
-    ```
+   ```bash
+   mkdir -p my-site/mkdocs my-site/src_docs/md my-site/docs
+   cd my-site
+   ```
 
-2. Create `mkdocs/mkdocs.yml` with this content:
+1. Create `mkdocs/mkdocs.yml` with this content:
 
-    ```yaml
-    site_name: My site
-    docs_dir: ../src_docs/md
-    theme:
-      name: materialx
-    ```
+   ```yaml
+   site_name: My site
+   docs_dir: ../src_docs/md
+   theme:
+     name: materialx
+   ```
 
-    `docs_dir` is resolved against the folder that holds `mkdocs.yml`, so
-    `../src_docs/md` points from `mkdocs/` to the Markdown folder. The theme
-    name is `materialx`, not `material`.
+   `docs_dir` is resolved against the folder that holds `mkdocs.yml`, so
+   `../src_docs/md` points from `mkdocs/` to the Markdown folder. The theme
+   name is `materialx`, not `material`.
 
-3. Create the first page, `src_docs/md/index.md`:
+1. Create the first page, `src_docs/md/index.md`:
 
-    ```markdown
-    # Hello
+   ```markdown
+   # Hello
 
-    This is my site.
-    ```
+   This is my site.
+   ```
 
-4. Build the site:
+1. Build the site:
 
-    ```bash
-    uvx vexy-mkdocs-tools build
-    ```
+   ```bash
+   uvx vexy-mkdocs-tools build
+   ```
 
 The tool prints its steps:
 
@@ -72,11 +72,11 @@ This runs `properdocs serve` with the same configuration. Press
 
 1. Put the domain in `src_docs/md/CNAME`:
 
-    ```bash
-    echo docs.example.com > src_docs/md/CNAME
-    ```
+   ```bash
+   echo docs.example.com > src_docs/md/CNAME
+   ```
 
-2. Build again.
+1. Build again.
 
 ProperDocs copies every file that is not Markdown from `src_docs/md/` to
 `docs/`, so `docs/CNAME` is written on every build. A `CNAME` that exists only in
@@ -85,7 +85,7 @@ ProperDocs copies every file that is not Markdown from `src_docs/md/` to
 ## Publish with GitHub Pages
 
 1. Commit `mkdocs/`, `src_docs/` and the built `docs/` folder.
-2. In the repository settings on GitHub, set **Pages** to deploy from the
+1. In the repository settings on GitHub, set **Pages** to deploy from the
    default branch and the `/docs` folder.
 
 The `.nojekyll` file that `vmt build` writes tells GitHub Pages to publish the

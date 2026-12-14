@@ -66,6 +66,6 @@ vmt --root path/to/site version
 The command prints the installed version, for example `0.1.1`.
 
 !!! note
-    Outside a site folder and without `--root`, every command stops with a
-    `BuildError: cannot locate site root …` traceback. See
-    [Troubleshooting](troubleshooting.md#cannot-locate-site-root).
+Outside a site folder and without `--root`, every command stops with a
+`BuildError: cannot locate site root …` traceback. See
+[Troubleshooting](troubleshooting.md#cannot-locate-site-root).

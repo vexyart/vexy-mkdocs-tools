@@ -3,12 +3,14 @@
 ## [Unreleased]
 
 ### Documentation plugins
+
 - Bundle source-backed Python references, cross-references, code includes and print-site; add a local authoring extra.
 - Use MaterialX metadata, tags and search, ordered awesome-nav navigation, a topic index and a combined print guide.
 - Render this site configuration and changelog directly from maintained repository files.
 - Add an integration build checking rendered includes, API links, inherited tags, search and print output.
 
 ### Changed (docs site and release scripts)
+
 - Documentation moved from the hand-written Jekyll site in `docs/` to ProperDocs +
   MaterialX: source in `src_docs/md/` (9 pages), config in `src_docs/mkdocs.yml`,
   built into `docs/` by `src_docs/build.sh` and the new `Docs` workflow. Published at
@@ -20,6 +22,7 @@
 - `pyproject.toml` gains a `Documentation` URL.
 
 ### Added
+
 - End-to-end tests that build a real fixture site (`src_docs/md` + `mkdocs.yml`
   → `docs/`) with `properdocs`, asserting the page renders, `.nojekyll` is
   written, and a `src_docs/md/CNAME` is copied into the output. Skip gracefully
@@ -31,17 +34,20 @@
 - `TODO.md` capturing path-to-v1.0, robustness ideas, and known behavior notes.
 
 ### Changed
+
 - `.gitignore` now excludes macOS `.DS_Store` and friends.
 
 ## [0.1.0]
 
 ### Added
+
 - First PyPI release as `vexy-mkdocs-tools`.
 - `build.sh` runs `uvx hatch clean` before building; `publish.sh` runs `gitnextver .`.
 
 ## [Unreleased]
 
 ### Added
+
 - Initial scaffolding: `pyproject.toml` with hatchling + hatch-vcs, `requires-python = ">=3.12"`.
 - `src/vexy_mkdocs_tools/cli.py` — Fire CLI with `build`, `serve`, `clean`, `format`, `version`.
 - Console-script entry points `vexy-mkdocs-tools` and `vmt`.

@@ -24,12 +24,12 @@ vmt build --help
 These flags choose the folders the commands work on. Relative paths are resolved
 against the current working directory.
 
-| Flag | Short | Default | Meaning |
-|---|---|---|---|
-| `--root` | `-r` | Found by searching upwards | The site root folder |
-| `--config` | `-c` | `<root>/mkdocs/mkdocs.yml` | The ProperDocs configuration file |
-| `--docs` | `-d` | `<root>/docs` | The output folder |
-| `--src` | `-s` | `<root>/src_docs/md` | The Markdown folder that Flowmark formats |
+| Flag       | Short | Default                    | Meaning                                   |
+| ---------- | ----- | -------------------------- | ----------------------------------------- |
+| `--root`   | `-r`  | Found by searching upwards | The site root folder                      |
+| `--config` | `-c`  | `<root>/mkdocs/mkdocs.yml` | The ProperDocs configuration file         |
+| `--docs`   | `-d`  | `<root>/docs`              | The output folder                         |
+| `--src`    | `-s`  | `<root>/src_docs/md`       | The Markdown folder that Flowmark formats |
 
 Fire accepts these flags before or after the command name, so
 `vmt --root site build` and `vmt build --root site` do the same thing.
@@ -49,22 +49,22 @@ Runs the full pipeline.
 vmt build [--verbose] [--no-format]
 ```
 
-| Flag | Short | Default | Meaning |
-|---|---|---|---|
-| `--verbose` | `-v` | off | Log at `DEBUG` level |
-| `--no-format` (also `--no_format`) | `-n` | off | Skip the Flowmark step |
+| Flag                               | Short | Default | Meaning                |
+| ---------------------------------- | ----- | ------- | ---------------------- |
+| `--verbose`                        | `-v`  | off     | Log at `DEBUG` level   |
+| `--no-format` (also `--no_format`) | `-n`  | off     | Skip the Flowmark step |
 
 Steps, in order:
 
 1. Unless `--no-format` is given, run Flowmark over the `--src` folder (see
    [`format`](#format)). If the folder does not exist, the build stops with
    `source Markdown directory missing: <path>`.
-2. Delete everything in the `--docs` folder except `CNAME`. Create the folder if
+1. Delete everything in the `--docs` folder except `CNAME`. Create the folder if
    it does not exist.
-3. Stop with `mkdocs config missing: <path>` if the configuration file does not
+1. Stop with `mkdocs config missing: <path>` if the configuration file does not
    exist.
-4. Run `properdocs build -f <config> -d <docs>` from the site root.
-5. Create `<docs>/.nojekyll`.
+1. Run `properdocs build -f <config> -d <docs>` from the site root.
+1. Create `<docs>/.nojekyll`.
 
 If any step fails, the tool logs the error and exits with status 1. A failed
 ProperDocs run is reported as `build failed (exit <code>)`.
